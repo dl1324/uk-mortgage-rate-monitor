@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-04T16:59:52.856966+00:00",
+  "last_checked": "2026-12-05T01:03:28.710895+00:00",
   "model_version": 4,
   "latest_values": {
     "headline_cpi": {
@@ -29,7 +29,7 @@
     },
     "bank_rate": {
       "value": 4.0,
-      "period": "2026-12-04",
+      "period": "2026-12-05",
       "source": "Bank of England"
     },
     "swap_2y": {
