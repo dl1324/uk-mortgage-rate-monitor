@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-09T23:27:21.326230+00:00",
+  "last_checked": "2026-12-10T07:41:52.358433+00:00",
   "model_version": 4,
   "latest_values": {
     "headline_cpi": {
@@ -29,11 +29,11 @@
     },
     "bank_rate": {
       "value": 4.0,
-      "period": "2026-12-09",
+      "period": "2026-12-10",
       "source": "Bank of England"
     },
     "swap_2y": {
-      "value": 4.65,
+      "value": 4.64,
       "period": "previous UK business-day close",
       "source": "BlueGamma public SONIA swap table"
     },
@@ -150,10 +150,10 @@
       ]
     },
     "12 months": {
-      "mortgage_2y_mid": 4.79,
+      "mortgage_2y_mid": 4.78,
       "mortgage_2y_range": [
-        4.44,
-        5.14
+        4.43,
+        5.13
       ],
       "mortgage_5y_mid": 4.78,
       "mortgage_5y_range": [
@@ -255,11 +255,11 @@
       },
       {
         "name": "Tracker 12m \u2192 2Y fix",
-        "lower_cost": 38232.0,
-        "base_cost": 45175.0,
-        "higher_cost": 54529.0,
+        "lower_cost": 38192.0,
+        "base_cost": 45135.0,
+        "higher_cost": 54489.0,
         "stress_range": 16297.0,
-        "difference_vs_base_lowest": 5065.0
+        "difference_vs_base_lowest": 5025.0
       },
       {
         "name": "Tracker 12m \u2192 3Y fix",
@@ -342,9 +342,9 @@
       {
         "wait_months": 12,
         "fix_term": "2y",
-        "model_fix_rate": 4.58,
+        "model_fix_rate": 4.57,
         "break_even_fix_rate": 5.2,
-        "headroom_pp": 0.62
+        "headroom_pp": 0.63
       },
       {
         "wait_months": 12,
