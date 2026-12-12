@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-12T01:30:39.384041+00:00",
+  "last_checked": "2026-12-12T09:44:01.765262+00:00",
   "model_version": 4,
   "latest_values": {
     "headline_cpi": {
@@ -77,7 +77,7 @@
         "5y": 5.48
       }
     },
-    "period": "December 11, 2026",
+    "period": "December 12, 2026",
     "source": "Rightmove / Podium average home-buyer rates"
   },
   "decision_products": {
