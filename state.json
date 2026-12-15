@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-14T00:53:32.493774+00:00",
+  "last_checked": "2026-12-15T05:06:30.781813+00:00",
   "model_version": 4,
   "latest_values": {
     "headline_cpi": {
@@ -29,32 +29,32 @@
     },
     "bank_rate": {
       "value": 4.0,
-      "period": "2026-12-14",
+      "period": "2026-12-15",
       "source": "Bank of England"
     },
     "swap_2y": {
-      "value": 4.64,
+      "value": 4.55,
       "period": "previous UK business-day close",
       "source": "BlueGamma public SONIA swap table"
     },
     "swap_5y": {
-      "value": 4.6,
+      "value": 4.5,
       "period": "previous UK business-day close",
       "source": "BlueGamma public SONIA swap table"
     },
     "gilt_2y": {
-      "value": 4.663834645048328,
-      "period": "2026-12-10",
+      "value": 4.558257064295082,
+      "period": "2026-12-11",
       "source": "Bank of England nominal gilt spot curve"
     },
     "gilt_5y": {
-      "value": 4.774702283380231,
-      "period": "2026-12-10",
+      "value": 4.6734663581192635,
+      "period": "2026-12-11",
       "source": "Bank of England nominal gilt spot curve"
     },
     "gilt_10y": {
-      "value": 5.094062250862587,
-      "period": "2026-12-10",
+      "value": 5.020008313512263,
+      "period": "2026-12-11",
       "source": "Bank of England nominal gilt spot curve"
     }
   },
@@ -108,9 +108,9 @@
       "source": "Which? / Moneyfacts daily remortgage table"
     },
     "fixed_10y": {
-      "lender": "Nationwide BS",
-      "rate": 5.22,
-      "fee": 1014.0,
+      "lender": "Santander UK Plc",
+      "rate": 5.17,
+      "fee": 1224.0,
       "source": "HomeOwners Alliance / MAB current remortgage table"
     }
   },
@@ -138,46 +138,46 @@
   "latest_pressure_index": 0.0357,
   "latest_forecast": {
     "6 months": {
-      "mortgage_2y_mid": 5.13,
+      "mortgage_2y_mid": 5.07,
       "mortgage_2y_range": [
-        4.83,
-        5.43
+        4.77,
+        5.37
       ],
-      "mortgage_5y_mid": 5.05,
+      "mortgage_5y_mid": 4.98,
       "mortgage_5y_range": [
-        4.75,
-        5.35
+        4.68,
+        5.28
       ]
     },
     "12 months": {
-      "mortgage_2y_mid": 4.78,
+      "mortgage_2y_mid": 4.72,
       "mortgage_2y_range": [
-        4.43,
-        5.13
+        4.37,
+        5.07
       ],
-      "mortgage_5y_mid": 4.76,
+      "mortgage_5y_mid": 4.7,
       "mortgage_5y_range": [
-        4.41,
-        5.11
+        4.35,
+        5.05
       ]
     },
     "2 years": {
-      "mortgage_2y_mid": 4.32,
+      "mortgage_2y_mid": 4.27,
       "mortgage_2y_range": [
-        3.87,
-        4.77
+        3.82,
+        4.72
       ],
-      "mortgage_5y_mid": 4.39,
+      "mortgage_5y_mid": 4.33,
       "mortgage_5y_range": [
-        3.94,
-        4.84
+        3.88,
+        4.78
       ]
     }
   },
   "latest_bank_rate_forecast": {
-    "6 months": 4.11,
-    "12 months": 4.01,
-    "2 years": 3.66
+    "6 months": 4.07,
+    "12 months": 3.97,
+    "2 years": 3.63
   },
   "latest_tactical_view": {
     "strategies": [
@@ -187,188 +187,188 @@
         "base_cost": 47633.0,
         "higher_cost": 47633.0,
         "stress_range": 0.0,
-        "difference_vs_base_lowest": 7523.0
+        "difference_vs_base_lowest": 7827.0
       },
       {
         "name": "3Y fix now \u2192 refinance",
-        "lower_cost": 42800.0,
-        "base_cost": 45557.0,
-        "higher_cost": 49251.0,
-        "stress_range": 6451.0,
-        "difference_vs_base_lowest": 5447.0
+        "lower_cost": 42616.0,
+        "base_cost": 45373.0,
+        "higher_cost": 49066.0,
+        "stress_range": 6450.0,
+        "difference_vs_base_lowest": 5567.0
       },
       {
         "name": "2Y fix now \u2192 refinance",
-        "lower_cost": 39389.0,
-        "base_cost": 43596.0,
-        "higher_cost": 49245.0,
-        "stress_range": 9856.0,
-        "difference_vs_base_lowest": 3486.0
+        "lower_cost": 39110.0,
+        "base_cost": 43315.0,
+        "higher_cost": 48961.0,
+        "stress_range": 9851.0,
+        "difference_vs_base_lowest": 3509.0
       },
       {
         "name": "Tracker 3m \u2192 2Y fix",
-        "lower_cost": 38974.0,
-        "base_cost": 45988.0,
-        "higher_cost": 55435.0,
-        "stress_range": 16461.0,
-        "difference_vs_base_lowest": 5878.0
+        "lower_cost": 38592.0,
+        "base_cost": 45602.0,
+        "higher_cost": 55044.0,
+        "stress_range": 16452.0,
+        "difference_vs_base_lowest": 5796.0
       },
       {
         "name": "Tracker 3m \u2192 3Y fix",
-        "lower_cost": 40063.0,
-        "base_cost": 47088.0,
-        "higher_cost": 56548.0,
-        "stress_range": 16485.0,
-        "difference_vs_base_lowest": 6978.0
+        "lower_cost": 39658.0,
+        "base_cost": 46679.0,
+        "higher_cost": 56135.0,
+        "stress_range": 16477.0,
+        "difference_vs_base_lowest": 6873.0
       },
       {
         "name": "Tracker 3m \u2192 5Y fix",
-        "lower_cost": 41708.0,
-        "base_cost": 48766.0,
-        "higher_cost": 58266.0,
-        "stress_range": 16558.0,
-        "difference_vs_base_lowest": 8656.0
+        "lower_cost": 41333.0,
+        "base_cost": 48388.0,
+        "higher_cost": 57884.0,
+        "stress_range": 16551.0,
+        "difference_vs_base_lowest": 8582.0
       },
       {
         "name": "Tracker 6m \u2192 2Y fix",
-        "lower_cost": 39432.0,
-        "base_cost": 46384.0,
-        "higher_cost": 55747.0,
-        "stress_range": 16315.0,
-        "difference_vs_base_lowest": 6274.0
+        "lower_cost": 38937.0,
+        "base_cost": 45885.0,
+        "higher_cost": 55242.0,
+        "stress_range": 16305.0,
+        "difference_vs_base_lowest": 6079.0
       },
       {
         "name": "Tracker 6m \u2192 3Y fix",
-        "lower_cost": 40510.0,
-        "base_cost": 47474.0,
-        "higher_cost": 56850.0,
-        "stress_range": 16340.0,
-        "difference_vs_base_lowest": 7364.0
+        "lower_cost": 39995.0,
+        "base_cost": 46954.0,
+        "higher_cost": 56325.0,
+        "stress_range": 16330.0,
+        "difference_vs_base_lowest": 7148.0
       },
       {
         "name": "Tracker 6m \u2192 5Y fix",
-        "lower_cost": 41798.0,
-        "base_cost": 48791.0,
-        "higher_cost": 58203.0,
-        "stress_range": 16405.0,
-        "difference_vs_base_lowest": 8681.0
+        "lower_cost": 41167.0,
+        "base_cost": 48154.0,
+        "higher_cost": 57560.0,
+        "stress_range": 16393.0,
+        "difference_vs_base_lowest": 8348.0
       },
       {
         "name": "Tracker 12m \u2192 2Y fix",
-        "lower_cost": 38268.0,
-        "base_cost": 45212.0,
-        "higher_cost": 54566.0,
-        "stress_range": 16298.0,
-        "difference_vs_base_lowest": 5102.0
+        "lower_cost": 37785.0,
+        "base_cost": 44724.0,
+        "higher_cost": 54072.0,
+        "stress_range": 16287.0,
+        "difference_vs_base_lowest": 4918.0
       },
       {
         "name": "Tracker 12m \u2192 3Y fix",
-        "lower_cost": 38890.0,
-        "base_cost": 45840.0,
-        "higher_cost": 55203.0,
-        "stress_range": 16313.0,
-        "difference_vs_base_lowest": 5730.0
+        "lower_cost": 38387.0,
+        "base_cost": 45333.0,
+        "higher_cost": 54690.0,
+        "stress_range": 16303.0,
+        "difference_vs_base_lowest": 5527.0
       },
       {
         "name": "Tracker 12m \u2192 5Y fix",
-        "lower_cost": 39052.0,
-        "base_cost": 46021.0,
-        "higher_cost": 55405.0,
-        "stress_range": 16353.0,
-        "difference_vs_base_lowest": 5911.0
+        "lower_cost": 38531.0,
+        "base_cost": 45494.0,
+        "higher_cost": 54873.0,
+        "stress_range": 16342.0,
+        "difference_vs_base_lowest": 5688.0
       },
       {
         "name": "Tracker throughout 5Y",
-        "lower_cost": 33187.0,
-        "base_cost": 40110.0,
-        "higher_cost": 49442.0,
-        "stress_range": 16255.0,
+        "lower_cost": 32886.0,
+        "base_cost": 39806.0,
+        "higher_cost": 49134.0,
+        "stress_range": 16248.0,
         "difference_vs_base_lowest": 0.0
       },
       {
-        "name": "Tracker until 5Y \u2264 4.50% (model month 18)",
-        "lower_cost": 37426.0,
-        "base_cost": 44378.0,
-        "higher_cost": 53744.0,
-        "stress_range": 16318.0,
-        "difference_vs_base_lowest": 4268.0
+        "name": "Tracker until 5Y \u2264 4.50% (model month 16)",
+        "lower_cost": 37484.0,
+        "base_cost": 44437.0,
+        "higher_cost": 53804.0,
+        "stress_range": 16320.0,
+        "difference_vs_base_lowest": 4631.0
       }
     ],
     "break_even_refi_rate_2v5": 4.85,
-    "model_refi_proxy_2y": 4.13,
+    "model_refi_proxy_2y": 4.08,
     "wait_break_evens": [
       {
         "wait_months": 3,
         "fix_term": "2y",
-        "model_fix_rate": 4.87,
-        "break_even_fix_rate": 5.27,
-        "headroom_pp": 0.4
+        "model_fix_rate": 4.84,
+        "break_even_fix_rate": 5.34,
+        "headroom_pp": 0.5
       },
       {
         "wait_months": 3,
         "fix_term": "3y",
-        "model_fix_rate": 4.82,
-        "break_even_fix_rate": 4.91,
-        "headroom_pp": 0.09
+        "model_fix_rate": 4.78,
+        "break_even_fix_rate": 4.94,
+        "headroom_pp": 0.16
       },
       {
         "wait_months": 3,
         "fix_term": "5y",
-        "model_fix_rate": 4.92,
+        "model_fix_rate": 4.88,
         "break_even_fix_rate": 4.8,
-        "headroom_pp": -0.12
+        "headroom_pp": -0.08
       },
       {
         "wait_months": 6,
         "fix_term": "2y",
-        "model_fix_rate": 4.93,
-        "break_even_fix_rate": 5.24,
-        "headroom_pp": 0.31
+        "model_fix_rate": 4.87,
+        "break_even_fix_rate": 5.3,
+        "headroom_pp": 0.43
       },
       {
         "wait_months": 6,
         "fix_term": "3y",
-        "model_fix_rate": 4.86,
-        "break_even_fix_rate": 4.89,
-        "headroom_pp": 0.03
+        "model_fix_rate": 4.8,
+        "break_even_fix_rate": 4.91,
+        "headroom_pp": 0.11
       },
       {
         "wait_months": 6,
         "fix_term": "5y",
-        "model_fix_rate": 4.95,
+        "model_fix_rate": 4.88,
         "break_even_fix_rate": 4.82,
-        "headroom_pp": -0.13
+        "headroom_pp": -0.06
       },
       {
         "wait_months": 12,
         "fix_term": "2y",
-        "model_fix_rate": 4.58,
-        "break_even_fix_rate": 5.19,
-        "headroom_pp": 0.61
+        "model_fix_rate": 4.52,
+        "break_even_fix_rate": 5.25,
+        "headroom_pp": 0.73
       },
       {
         "wait_months": 12,
         "fix_term": "3y",
-        "model_fix_rate": 4.54,
-        "break_even_fix_rate": 4.85,
-        "headroom_pp": 0.31
+        "model_fix_rate": 4.48,
+        "break_even_fix_rate": 4.87,
+        "headroom_pp": 0.39
       },
       {
         "wait_months": 12,
         "fix_term": "5y",
-        "model_fix_rate": 4.66,
-        "break_even_fix_rate": 4.87,
-        "headroom_pp": 0.21
+        "model_fix_rate": 4.6,
+        "break_even_fix_rate": 4.88,
+        "headroom_pp": 0.28
       }
     ],
     "trigger_target": 4.5,
-    "trigger_month": 18
+    "trigger_month": 16
   },
   "latest_ten_year_view": {
     "fixed_10y": {
-      "lender": "Nationwide BS",
-      "rate": 5.22,
-      "fee": 1014.0,
+      "lender": "Santander UK Plc",
+      "rate": 5.17,
+      "fee": 1224.0,
       "source": "HomeOwners Alliance / MAB current remortgage table"
     },
     "fixed_5y": {
@@ -377,12 +377,12 @@
       "fee": 1499.0,
       "source": "Which? / Moneyfacts daily remortgage table"
     },
-    "cost_10y": 93350.0,
+    "cost_10y": 92607.0,
     "cost_5plus5_lower": 77285.0,
     "cost_5plus5_base": 85657.0,
     "cost_5plus5_higher": 94148.0,
     "future_5y_proxy": 4.5,
-    "break_even_second_5y_rate": 5.41,
+    "break_even_second_5y_rate": 5.32,
     "note": "The year-5 mortgage rate is a long-horizon planning assumption, not a precise forecast."
   },
   "alert_anchor": {
