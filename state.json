@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-16T08:40:56.010960+00:00",
+  "last_checked": "2026-12-16T18:56:35.461364+00:00",
   "model_version": 4,
   "latest_values": {
     "headline_cpi": {
@@ -43,18 +43,18 @@
       "source": "BlueGamma public SONIA swap table"
     },
     "gilt_2y": {
-      "value": 4.548818541248986,
-      "period": "2026-12-14",
+      "value": 4.493528248766204,
+      "period": "2026-12-15",
       "source": "Bank of England nominal gilt spot curve"
     },
     "gilt_5y": {
-      "value": 4.66100288069449,
-      "period": "2026-12-14",
+      "value": 4.608057685067164,
+      "period": "2026-12-15",
       "source": "Bank of England nominal gilt spot curve"
     },
     "gilt_10y": {
-      "value": 5.00923461057312,
-      "period": "2026-12-14",
+      "value": 4.975227767668642,
+      "period": "2026-12-15",
       "source": "Bank of England nominal gilt spot curve"
     }
   },
@@ -77,7 +77,7 @@
         "5y": 5.48
       }
     },
-    "period": "December 15, 2026",
+    "period": "December 16, 2026",
     "source": "Rightmove / Podium average home-buyer rates"
   },
   "decision_products": {
@@ -138,15 +138,15 @@
   "latest_pressure_index": -0.0714,
   "latest_forecast": {
     "6 months": {
-      "mortgage_2y_mid": 4.99,
+      "mortgage_2y_mid": 4.98,
       "mortgage_2y_range": [
-        4.69,
-        5.29
+        4.68,
+        5.28
       ],
-      "mortgage_5y_mid": 4.88,
+      "mortgage_5y_mid": 4.87,
       "mortgage_5y_range": [
-        4.58,
-        5.18
+        4.57,
+        5.17
       ]
     },
     "12 months": {
@@ -162,15 +162,15 @@
       ]
     },
     "2 years": {
-      "mortgage_2y_mid": 4.21,
+      "mortgage_2y_mid": 4.2,
       "mortgage_2y_range": [
-        3.76,
-        4.66
+        3.75,
+        4.65
       ],
-      "mortgage_5y_mid": 4.27,
+      "mortgage_5y_mid": 4.26,
       "mortgage_5y_range": [
-        3.82,
-        4.72
+        3.81,
+        4.71
       ]
     }
   },
@@ -191,35 +191,35 @@
       },
       {
         "name": "3Y fix now \u2192 refinance",
-        "lower_cost": 42845.0,
-        "base_cost": 45600.0,
-        "higher_cost": 49292.0,
+        "lower_cost": 42808.0,
+        "base_cost": 45563.0,
+        "higher_cost": 49255.0,
         "stress_range": 6447.0,
-        "difference_vs_base_lowest": 6319.0
+        "difference_vs_base_lowest": 6282.0
       },
       {
         "name": "2Y fix now \u2192 refinance",
-        "lower_cost": 38607.0,
-        "base_cost": 42809.0,
-        "higher_cost": 48451.0,
+        "lower_cost": 38551.0,
+        "base_cost": 42753.0,
+        "higher_cost": 48395.0,
         "stress_range": 9844.0,
-        "difference_vs_base_lowest": 3528.0
+        "difference_vs_base_lowest": 3472.0
       },
       {
         "name": "Tracker 3m \u2192 2Y fix",
-        "lower_cost": 37960.0,
-        "base_cost": 44963.0,
-        "higher_cost": 54398.0,
-        "stress_range": 16438.0,
-        "difference_vs_base_lowest": 5682.0
+        "lower_cost": 37868.0,
+        "base_cost": 44871.0,
+        "higher_cost": 54305.0,
+        "stress_range": 16437.0,
+        "difference_vs_base_lowest": 5590.0
       },
       {
         "name": "Tracker 3m \u2192 3Y fix",
-        "lower_cost": 39036.0,
-        "base_cost": 46052.0,
-        "higher_cost": 55500.0,
-        "stress_range": 16464.0,
-        "difference_vs_base_lowest": 6771.0
+        "lower_cost": 39005.0,
+        "base_cost": 46020.0,
+        "higher_cost": 55468.0,
+        "stress_range": 16463.0,
+        "difference_vs_base_lowest": 6739.0
       },
       {
         "name": "Tracker 3m \u2192 5Y fix",
@@ -231,43 +231,43 @@
       },
       {
         "name": "Tracker 6m \u2192 2Y fix",
-        "lower_cost": 38154.0,
-        "base_cost": 45094.0,
-        "higher_cost": 54443.0,
-        "stress_range": 16289.0,
-        "difference_vs_base_lowest": 5813.0
+        "lower_cost": 38068.0,
+        "base_cost": 45007.0,
+        "higher_cost": 54355.0,
+        "stress_range": 16287.0,
+        "difference_vs_base_lowest": 5726.0
       },
       {
         "name": "Tracker 6m \u2192 3Y fix",
-        "lower_cost": 39133.0,
-        "base_cost": 46084.0,
-        "higher_cost": 55446.0,
-        "stress_range": 16313.0,
-        "difference_vs_base_lowest": 6803.0
+        "lower_cost": 39047.0,
+        "base_cost": 45997.0,
+        "higher_cost": 55358.0,
+        "stress_range": 16311.0,
+        "difference_vs_base_lowest": 6716.0
       },
       {
         "name": "Tracker 6m \u2192 5Y fix",
-        "lower_cost": 39993.0,
-        "base_cost": 46970.0,
-        "higher_cost": 56363.0,
-        "stress_range": 16370.0,
-        "difference_vs_base_lowest": 7689.0
+        "lower_cost": 39906.0,
+        "base_cost": 46882.0,
+        "higher_cost": 56275.0,
+        "stress_range": 16369.0,
+        "difference_vs_base_lowest": 7601.0
       },
       {
         "name": "Tracker 12m \u2192 2Y fix",
-        "lower_cost": 37127.0,
-        "base_cost": 44060.0,
-        "higher_cost": 53401.0,
-        "stress_range": 16274.0,
-        "difference_vs_base_lowest": 4779.0
+        "lower_cost": 37091.0,
+        "base_cost": 44023.0,
+        "higher_cost": 53364.0,
+        "stress_range": 16273.0,
+        "difference_vs_base_lowest": 4742.0
       },
       {
         "name": "Tracker 12m \u2192 3Y fix",
-        "lower_cost": 37576.0,
-        "base_cost": 44514.0,
-        "higher_cost": 53862.0,
+        "lower_cost": 37558.0,
+        "base_cost": 44496.0,
+        "higher_cost": 53844.0,
         "stress_range": 16286.0,
-        "difference_vs_base_lowest": 5233.0
+        "difference_vs_base_lowest": 5215.0
       },
       {
         "name": "Tracker 12m \u2192 5Y fix",
@@ -295,21 +295,21 @@
       }
     ],
     "break_even_refi_rate_2v5": 4.69,
-    "model_refi_proxy_2y": 3.99,
+    "model_refi_proxy_2y": 3.98,
     "wait_break_evens": [
       {
         "wait_months": 3,
         "fix_term": "2y",
-        "model_fix_rate": 4.8,
-        "break_even_fix_rate": 5.24,
-        "headroom_pp": 0.44
+        "model_fix_rate": 4.79,
+        "break_even_fix_rate": 5.25,
+        "headroom_pp": 0.46
       },
       {
         "wait_months": 3,
         "fix_term": "3y",
         "model_fix_rate": 4.71,
-        "break_even_fix_rate": 4.82,
-        "headroom_pp": 0.11
+        "break_even_fix_rate": 4.83,
+        "headroom_pp": 0.12
       },
       {
         "wait_months": 3,
@@ -321,30 +321,30 @@
       {
         "wait_months": 6,
         "fix_term": "2y",
-        "model_fix_rate": 4.79,
-        "break_even_fix_rate": 5.2,
-        "headroom_pp": 0.41
+        "model_fix_rate": 4.78,
+        "break_even_fix_rate": 5.21,
+        "headroom_pp": 0.43
       },
       {
         "wait_months": 6,
         "fix_term": "3y",
-        "model_fix_rate": 4.69,
+        "model_fix_rate": 4.68,
         "break_even_fix_rate": 4.8,
-        "headroom_pp": 0.11
+        "headroom_pp": 0.12
       },
       {
         "wait_months": 6,
         "fix_term": "5y",
-        "model_fix_rate": 4.75,
+        "model_fix_rate": 4.74,
         "break_even_fix_rate": 4.72,
-        "headroom_pp": -0.03
+        "headroom_pp": -0.02
       },
       {
         "wait_months": 12,
         "fix_term": "2y",
         "model_fix_rate": 4.44,
-        "break_even_fix_rate": 5.11,
-        "headroom_pp": 0.67
+        "break_even_fix_rate": 5.12,
+        "headroom_pp": 0.68
       },
       {
         "wait_months": 12,
